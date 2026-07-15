@@ -1,0 +1,30 @@
+{
+  "name": "prompt-effect",
+  "version": "0.1.0",
+  "description": "Define LLM-powered procedures with generator functions and explicit ask effects",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "example": "tsx examples/basic.ts",
+    "example:retention": "tsx examples/retention-middleware.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "zod": "^4.4.3"
+  }
+}

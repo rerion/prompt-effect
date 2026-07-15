@@ -1,0 +1,26 @@
+{
+  "name": "prompt-effect-repo",
+  "private": true,
+  "description": "LLM-powered procedures with generator functions and explicit ask effects",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck",
+    "example": "pnpm --filter prompt-effect example"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.11.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.7"
+  }
+}

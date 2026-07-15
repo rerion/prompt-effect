@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+packages/*/dist/
+
+# typescript
+*.tsbuildinfo
+
+# test / tooling caches
+.vitest/
+coverage/
+
+# env / secrets
+.env
+.env.*
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

@@ -1,0 +1,32 @@
+{
+  "name": "@prompt-effect/anthropic",
+  "version": "0.1.0",
+  "description": "Anthropic oracle adapter for prompt-effect",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "prompt-effect": "workspace:*"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "^0.39.0 || ^0.40.0 || ^0.111.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.111.0"
+  }
+}

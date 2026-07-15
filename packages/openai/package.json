@@ -1,0 +1,32 @@
+{
+  "name": "@prompt-effect/openai",
+  "version": "0.1.0",
+  "description": "OpenAI-compatible oracle adapter for prompt-effect",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "prompt-effect": "workspace:*"
+  },
+  "peerDependencies": {
+    "openai": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "openai": "^5.8.2"
+  }
+}
